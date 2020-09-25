@@ -3,7 +3,7 @@ Ubuntu comes with libdivsufsort and bzlib natively in its repo. To install, run:
 
 `sudo apt install libdivsufsort-dev libbz2-dev`
 
-# Red Hat based Linux distributions
+# Other Linux distributions
 For other Linux distributions than Ubuntu, libdivsufsort needs to be installed separately.
 
 Set `LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib` to link to shared libraries located in /usr/local/bin. Note that this is only valid for this shell session.
